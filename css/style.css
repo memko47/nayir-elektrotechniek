@@ -237,9 +237,13 @@ legend { padding: 0; margin-bottom: 16px; font-size: 1.25rem; font-weight: 650; 
 .gebied-raster { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
 .gebied p { margin-top: 20px; }
 .plaatsen { color: var(--tekst-zacht); }
-.landkaart { width: 100%; background: var(--kast); border-radius: 6px; }
+.landkaart { width: 100%; border-radius: 6px; }
+.land { fill: var(--kast); }
 .water { fill: none; stroke: #fff; stroke-linejoin: round; stroke-linecap: round; }
-.water-naam { fill: #55605C; font: 500 20px var(--lees); }
+.water .vlak { fill: #fff; fill-rule: evenodd; stroke: none; }
+.bereik { fill: var(--amber); }
+.rand { fill: none; stroke: #000; stroke-width: 3; }
+.straal { font: 650 29px var(--lees); text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 18; }
 .plaats text { font: 500 24px var(--lees); }
 .thuis circle { fill: var(--amber); stroke: #000; stroke-width: 5; }
 .thuis text { font: 650 29px var(--lees); fill: #fff; }
@@ -363,9 +367,9 @@ figcaption { margin-top: 12px; font-size: .9375rem; color: var(--tekst-zacht); }
   .meterkast { max-width: 380px; margin-inline: auto; }
   .stappen, .noodstappen { grid-template-columns: 1fr; }
   .strip { max-width: 260px; }
-  .plaats g:not(.groot, .thuis), .water-naam { display: none; }
+  .plaats g:not(.groot, .thuis) { display: none; }
   .landkaart { aspect-ratio: 1.035; }
-  .plaats .groot text { font-size: 31px; }
+  .plaats .groot text, .straal { font-size: 31px; }
   .vragen details p { padding-right: 0; }
   .contact form { grid-template-columns: 1fr; }
   .contact form .knop { flex: 1 1 100%; }
