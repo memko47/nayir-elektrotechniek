@@ -364,8 +364,8 @@ figcaption { margin-top: 12px; font-size: .9375rem; color: var(--tekst-zacht); }
   .stappen, .noodstappen { grid-template-columns: 1fr; }
   .strip { max-width: 260px; }
   .plaats g:not(.groot, .thuis), .water-naam { display: none; }
-  .landkaart { aspect-ratio: 1; }
-  .plaats .groot text { font-size: 30px; }
+  .landkaart { aspect-ratio: 1.035; }
+  .plaats .groot text { font-size: 31px; }
   .vragen details p { padding-right: 0; }
   .contact form { grid-template-columns: 1fr; }
   .contact form .knop { flex: 1 1 100%; }
