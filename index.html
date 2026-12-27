@@ -23,10 +23,10 @@
   "@context": "https://schema.org",
   "@type": "Electrician",
   "name": "Nayir Elektrotechniek",
-  "description": "Elektricien uit Krimpen aan de Lek voor storingen, groepenkasten, laadpalen, inductie, zonnepanelen en verbouwingen.",
-  "telephone": "+31600000000",
-  "email": "info@example.com",
-  "address": { "@type": "PostalAddress", "addressLocality": "Krimpen aan de Lek", "addressRegion": "Zuid-Holland", "addressCountry": "NL" },
+  "description": "Elektricien uit Krimpen aan de Lek voor storingen, groepenkasten, laadpalen, inductie en verbouwingen.",
+  "telephone": "+31639087075",
+  "email": "nayirelektrotechniek@gmail.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "Kamillestraat 1", "postalCode": "2931 TE", "addressLocality": "Krimpen aan de Lek", "addressRegion": "Zuid-Holland", "addressCountry": "NL" },
   "geo": { "@type": "GeoCoordinates", "latitude": 51.8954, "longitude": 4.6375 },
   "areaServed": ["Krimpen aan de Lek", "Lekkerkerk", "Ouderkerk aan den IJssel", "Krimpen aan den IJssel", "Bergambacht", "Schoonhoven", "Stolwijk", "Gouderak", "Capelle aan den IJssel", "Ridderkerk", "Alblasserdam", "Nieuw-Lekkerland"]
 }
@@ -48,7 +48,7 @@
     <a href="#werkgebied">Werkgebied</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="knop knop-amber kop-bel" href="tel:+31600000000">Bel 06 00 00 00 00</a>
+  <a class="knop knop-amber kop-bel" href="tel:+31639087075">Bel 06 39 08 70 75</a>
   <button class="menu-knop" type="button" popovertarget="menu">Menu</button>
 </header>
 
@@ -61,8 +61,8 @@
       <h1>Elektricien in Krimpen aan de Lek</h1>
       <p>Storing, een nieuwe groepenkast of een laadpaal op de oprit. Bel of stuur een foto van je meterkast, dan weet je snel waar je aan toe bent.</p>
       <div class="knoppen">
-        <a class="knop knop-amber" href="tel:+31600000000">Bel 06 00 00 00 00</a>
-        <a class="knop knop-lijn" href="https://wa.me/31600000000?text=Hallo%20Nayir%20Elektrotechniek%2C%20ik%20heb%20een%20vraag%20over%20">Stuur een WhatsApp</a>
+        <a class="knop knop-amber" href="tel:+31639087075">Bel 06 39 08 70 75</a>
+        <a class="knop knop-lijn" href="https://wa.me/31639087075?text=Hallo%20Nayir%20Elektrotechniek%2C%20ik%20heb%20een%20vraag%20over%20">Stuur een WhatsApp</a>
       </div>
     </div>
 
@@ -93,18 +93,17 @@
       <!-- schoorsteen -->
       <path class="muur" d="M806 214V150H838V190"/>
 
-      <!-- 5 zolder: batterij + omvormer -->
+      <!-- 5 verbouwing: zolder en kamer -->
       <g data-groep="5" class="aan">
         <path class="kamer" d="M700 285V273L950 105 1200 273V285Z"/>
-        <rect class="meubel" x="896" y="212" width="62" height="70" rx="6"/>
-        <path class="detail cel" d="M906 262h42v11h-42zM906 247h42v11h-42zM906 232h42v11h-42zM918 206h18v6h-18z"/>
-        <rect class="meubel" x="990" y="222" width="34" height="42" rx="4"/>
-        <path class="detail" d="M997 230h20v10h-20z"/>
-        <path class="draad" d="M958 246h32M1007 222V158"/>
-      </g>
-
-      <!-- 6 verbouwing -->
-      <g data-groep="6" class="aan">
+        <circle class="gloed" cx="950" cy="206" r="46"/>
+        <path class="draad" d="M950 105V196"/>
+        <circle class="detail" cx="950" cy="205" r="8"/>
+        <circle class="meubel" cx="860" cy="260" r="23"/>
+        <circle class="detail" cx="860" cy="260" r="12"/>
+        <circle class="meubel" cx="860" cy="260" r="5"/>
+        <path class="meubel" d="M1016 246h48v37h-48zM1069 254h38v29h-38zM1022 214h36v29h-36z"/>
+        <path class="detail" d="M1036 246h8v13h-8zM1085 254h7v11h-7zM1037 214h7v11h-7z"/>
         <rect class="kamer" x="700" y="285" width="245" height="130"/>
         <circle class="gloed" cx="800" cy="322" r="46"/>
         <path class="draad" d="M800 285V312M734 285V352H764V415M764 372H790"/>
@@ -114,8 +113,8 @@
         <path class="meubel" d="M905 392h30v23h-30zM914 392v-7h12v7h-3v-4h-6v4zM710 415 718 330h7L717 415Z"/>
       </g>
 
-      <!-- 7 storing: badkamer met wasmachine -->
-      <g data-groep="7">
+      <!-- 6 storing: badkamer met wasmachine -->
+      <g data-groep="6">
         <rect class="kamer" x="945" y="285" width="255" height="130"/>
         <path class="meubel" d="M1040 285h56v8h-56zM966 372h108v8a30 30 0 0 1-30 30h-48a30 30 0 0 1-30-30zM976 350h5v22h-5zM976 350h16v5h-16zM1128 356h56v59h-56z"/>
         <circle class="detail" cx="1156" cy="390" r="17"/>
@@ -156,12 +155,6 @@
       <path class="muur" d="M700 273V560M1200 273V560M700 285H1200M700 415H1200M945 285V415M880 415V560M960 415V560M690 560H1210"/>
       <path class="muur dak" d="M664 297 950 105 1236 297"/>
 
-      <!-- panelen op het dak -->
-      <g data-groep="5" class="aan panelen" transform="translate(950 105) rotate(33.87)">
-        <path class="kamer" d="M52-22H112V-10H52ZM118-22H178V-10H118ZM184-22H244V-10H184ZM250-22H310V-10H250Z"/>
-        <path class="muur dun" d="M70-10V-4M160-10V-4M202-10V-4M292-10V-4"/>
-      </g>
-
       <!-- 4 laadpaal en auto -->
       <g data-groep="4" class="aan auto">
         <path class="kabel" d="M1217 508C1217 566 1262 566 1270 524"/>
@@ -182,13 +175,12 @@
       <button class="automaat" type="button" data-groep="2" aria-pressed="true"><span class="nr">2</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Keuken en inductie</span></button>
       <button class="automaat" type="button" data-groep="3" aria-pressed="true"><span class="nr">3</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Groepen&shy;kast</span></button>
       <button class="automaat" type="button" data-groep="4" aria-pressed="true"><span class="nr">4</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Laadpaal</span></button>
-      <button class="automaat" type="button" data-groep="5" aria-pressed="true"><span class="nr">5</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Zon en batterij</span></button>
-      <button class="automaat" type="button" data-groep="6" aria-pressed="true"><span class="nr">6</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Ver&shy;bouwing</span></button>
-      <button class="automaat" type="button" data-groep="7" aria-pressed="false"><span class="nr">7</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Storing</span></button>
+      <button class="automaat" type="button" data-groep="5" aria-pressed="true"><span class="nr">5</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Ver&shy;bouwing</span></button>
+      <button class="automaat" type="button" data-groep="6" aria-pressed="false"><span class="nr">6</span><span class="hendel"></span><span class="vlag"></span><span class="sticker">Storing</span></button>
     </div>
     <div class="uitleg" aria-live="polite">
       <p class="uitleg-kop">Zet een groep om</p>
-      <p class="uitleg-tekst">In het huis zie je wat we daar doen. Groep 7 blijft er steeds uit vallen. Probeer maar.</p>
+      <p class="uitleg-tekst">In het huis zie je wat we daar doen. Groep 6 blijft er steeds uit vallen. Probeer maar.</p>
       <a class="uitleg-link" href="#diensten">Bekijk alle groepen</a>
     </div>
   </div>
@@ -213,7 +205,7 @@
             <li>Netwerkkabels en wifi-punten</li>
           </ul>
           <div><h4>Goed om te weten</h4><p>Heb je in de keuken of badkamer nog stopcontacten zonder randaarde? Laat die als eerste nakijken.</p>
-          <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20ik%20heb%20een%20klus%20met%20licht%20of%20stopcontacten%3A%20">App over licht en stopcontacten</a></div>
+          <a class="knop knop-zwart" href="https://wa.me/31639087075?text=Hallo%2C%20ik%20heb%20een%20klus%20met%20licht%20of%20stopcontacten%3A%20">App over licht en stopcontacten</a></div>
         </div>
       </details>
 
@@ -227,7 +219,7 @@
             <li>Stopcontacten en licht boven het werkblad</li>
           </ul>
           <div><h4>Goed om te weten</h4><p>Voor inductie heb je niet altijd 3-fase nodig. Bij normaal koken gebruikt een kookplaat meestal 2 tot 4 kW. <a href="#aansluiting">Check wat er bij jou past</a>.</p>
-          <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20mijn%20keuken%20of%20inductie%3A%20">App over je keuken</a></div>
+          <a class="knop knop-zwart" href="https://wa.me/31639087075?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20mijn%20keuken%20of%20inductie%3A%20">App over je keuken</a></div>
         </div>
       </details>
 
@@ -241,7 +233,7 @@
             <li>Meten, testen en een nieuwe groepenverklaring</li>
           </ul>
           <div><h4>Goed om te weten</h4><p>Een oude kast hoeft niet altijd weg. NEN 1010 geldt voor nieuw werk en uitbreidingen, niet met terugwerkende kracht. We kijken eerst wat er nog goed is.</p>
-          <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20hierbij%20een%20foto%20van%20mijn%20groepenkast.%20Mijn%20vraag%3A%20">App een foto van je groepenkast</a></div>
+          <a class="knop knop-zwart" href="https://wa.me/31639087075?text=Hallo%2C%20hierbij%20een%20foto%20van%20mijn%20groepenkast.%20Mijn%20vraag%3A%20">App een foto van je groepenkast</a></div>
         </div>
       </details>
 
@@ -255,26 +247,12 @@
             <li>Grondkabel naar oprit of carport</li>
           </ul>
           <div><h4>Goed om te weten</h4><p>Met 3,7 kW laad je in tien uur ongeveer 185 tot 245 kilometer bij. Dat kan op een gewone 1-fase aansluiting.</p>
-          <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20ik%20wil%20thuis%20een%20laadpaal.%20Mijn%20situatie%3A%20">App over een laadpaal</a></div>
+          <a class="knop knop-zwart" href="https://wa.me/31639087075?text=Hallo%2C%20ik%20wil%20thuis%20een%20laadpaal.%20Mijn%20situatie%3A%20">App over een laadpaal</a></div>
         </div>
       </details>
 
       <details id="groep-5" name="groep">
-        <summary><span class="mini"></span><span class="kaart-nr">5</span><h3>Zon en batterij</h3><span class="kort">Zonnepanelen aansluiten en meer van je eigen stroom gebruiken.</span></summary>
-        <div class="kaart-in">
-          <ul>
-            <li>Omvormer aansluiten op een eigen groep</li>
-            <li>Thuisbatterij aansluiten en beveiligen</li>
-            <li>Auto laden op je eigen zonnestroom</li>
-            <li>Een bestaande zonne-installatie nakijken</li>
-          </ul>
-          <div><h4>Goed om te weten</h4><p>Vanaf 1 januari 2027 kun je niet meer salderen. Stroom die je zelf gebruikt, levert dan meer op dan stroom die je teruglevert.</p>
-          <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20zonnepanelen%20of%20een%20thuisbatterij%3A%20">App over zon en batterij</a></div>
-        </div>
-      </details>
-
-      <details id="groep-6" name="groep">
-        <summary><span class="mini"></span><span class="kaart-nr">6</span><h3>Verbouwing</h3><span class="kort">Van leidingen in de ruwbouw tot de laatste afdekplaat.</span></summary>
+        <summary><span class="mini"></span><span class="kaart-nr">5</span><h3>Verbouwing</h3><span class="kort">Van leidingen in de ruwbouw tot de laatste afdekplaat.</span></summary>
         <div class="kaart-in">
           <ul>
             <li>Samen een elektraplan maken, kamer voor kamer</li>
@@ -283,12 +261,12 @@
             <li>Afmonteren na de stukadoor en de schilder</li>
           </ul>
           <div><h4>Goed om te weten</h4><p>Bel voordat de stukadoor komt. Een extra leiding is dan zo gelegd. Daarna moet de muur weer open.</p>
-          <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20ik%20ga%20verbouwen%20en%20zoek%20een%20elektricien.%20Het%20gaat%20om%3A%20">App over je verbouwing</a></div>
+          <a class="knop knop-zwart" href="https://wa.me/31639087075?text=Hallo%2C%20ik%20ga%20verbouwen%20en%20zoek%20een%20elektricien.%20Het%20gaat%20om%3A%20">App over je verbouwing</a></div>
         </div>
       </details>
 
-      <details id="groep-7" name="groep">
-        <summary><span class="mini"></span><span class="kaart-nr">7</span><h3>Storing</h3><span class="kort">Een groep die uitvalt, kortsluiting of helemaal geen stroom.</span></summary>
+      <details id="groep-6" name="groep">
+        <summary><span class="mini"></span><span class="kaart-nr">6</span><h3>Storing</h3><span class="kort">Een groep die uitvalt, kortsluiting of helemaal geen stroom.</span></summary>
         <div class="kaart-in">
           <ul>
             <li>Kortsluiting en lekstroom opsporen</li>
@@ -297,7 +275,7 @@
             <li>Kapotte groepen en schakelaars vervangen</li>
           </ul>
           <div><h4>Goed om te weten</h4><p>Loop eerst het <a href="#storing">stappenplan bij een storing</a> na. Vaak weet je dan al in welke groep de fout zit.</p>
-          <a class="knop knop-zwart" href="tel:+31600000000">Bel over een storing</a></div>
+          <a class="knop knop-zwart" href="tel:+31639087075">Bel over een storing</a></div>
         </div>
       </details>
     </div>
@@ -375,7 +353,7 @@
         <h3 id="uitslag-kop">Dit past, met slim laden</h3>
         <p id="uitslag-tekst">Samen 8,7 kW, en je aansluiting levert 8 kW. Met load balancing wacht de auto even als jij kookt of wast. Een zwaardere aansluiting is daar niet voor nodig.</p>
       </div>
-      <a class="knop knop-zwart" id="uitslag-app" href="https://wa.me/31600000000">App deze uitslag</a>
+      <a class="knop knop-zwart" id="uitslag-app" href="https://wa.me/31639087075">App deze uitslag</a>
     </div>
     <p class="bron">Vermogens bij normaal gebruik volgens <a href="https://www.rvo.nl/sites/default/files/2026-10/Wat-kan-wel-met-een-1-fase-stroomaansluiting.pdf">RVO, oktober 2026</a>. Dit is een indicatie. Bij jou thuis meten we het na.</p>
   </div>
@@ -428,7 +406,7 @@
         <li>De vrije ruimte op de wand</li>
         <li>De groepenverklaring, als die er hangt</li>
       </ol>
-      <a class="knop knop-zwart" href="https://wa.me/31600000000?text=Hallo%2C%20hierbij%20een%20foto%20van%20mijn%20meterkast.%20Mijn%20vraag%3A%20">Stuur je foto via WhatsApp</a>
+      <a class="knop knop-zwart" href="https://wa.me/31639087075?text=Hallo%2C%20hierbij%20een%20foto%20van%20mijn%20meterkast.%20Mijn%20vraag%3A%20">Stuur je foto via WhatsApp</a>
     </div>
 
     <ol class="stappen">
@@ -471,7 +449,7 @@
     </ol>
     <div class="alarm">
       <p><strong>Ruik je brandlucht, of is er iets heet of verkleurd?</strong> Zet de hoofdschakelaar uit, blijf van de kast af en bel ons. Bij brand bel je 112.</p>
-      <a class="knop knop-amber" href="tel:+31600000000">Bel 06 00 00 00 00</a>
+      <a class="knop knop-amber" href="tel:+31639087075">Bel 06 39 08 70 75</a>
     </div>
   </div>
 </section>
@@ -486,32 +464,31 @@
       <p>Staat jouw plaats er niet bij? <a href="#contact">Vraag het even</a>.</p>
     </div>
     <figure>
-      <svg class="landkaart" viewBox="-40 -50 1130 770" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Kaart van de Krimpenerwaard met Krimpen aan de Lek gemarkeerd, tussen de Lek, de Hollandse IJssel en de Nieuwe Maas">
+      <svg class="landkaart" viewBox="-40 -50 1130 770" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Kaart van de Krimpenerwaard en omgeving, van Rotterdam en Delft tot Gouda, Schoonhoven, Gorinchem en Dordrecht, met Krimpen aan de Lek gemarkeerd">
         <g class="water">
-          <path stroke-width="30" d="M142 481L137 450L128 436L120 429L108 423L97 421L90 423L78 431L70 441L53 466L42 480L22 491L3 497L-11 498L-35 495L-68 487M230 472L204 479L178 490M393 536L373 532L336 520L329 515L299 485L276 479L230 472M178 490L169 493L158 494L149 490L145 487L142 481M230 472L211 472L192 480L178 490"/>
-          <path stroke-width="24" d="M1296 238L1283 248L1276 251L1266 251L1257 250L1233 237L1217 234L1210 235L1200 240L1194 247L1185 263L1174 293L1163 309L1151 319L1145 321L1061 339L1036 339L1002 328L985 326L967 327L949 330L941 333L925 345L913 363L898 377L888 390L875 400L816 421L792 427L768 430L747 444L714 472L700 481L680 491L666 501L652 507L641 508L615 507L600 510L553 524L535 535L515 538L497 538L443 533L431 533L408 539L393 536"/>
-          <path stroke-width="20" d="M481 666L472 651L459 637L436 618L418 582L409 559L393 536M492 688L481 666M530 817L524 785L526 772L532 754L530 741L522 727L492 688"/>
-          <path stroke-width="13" d="M577 99L555 117L544 133L532 144L527 165L522 171L490 182L472 197L436 206L429 210L426 215L428 219L452 246L465 270L464 276L452 282L448 287L445 307L435 344L431 346L413 347L404 350L400 354L387 383L382 390L376 392L357 387L345 388L318 406L303 412L299 419M681 49L677 49L665 57L654 58M654 58L639 58L633 61M299 419L293 434M293 434L263 458L242 464L230 472M633 61L604 96L593 98L577 99M659 58L654 59M654 59L650 58M682 49L681 49"/>
-          <path stroke-width="9" d="M1032 -3L1024 -10L1017 -11L996 3L983 6L974 11L959 17L938 19L917 15L894 28L881 29M1211 -89L1201 -81L1195 -75L1187 -58L1175 -44L1173 -31L1168 -24L1161 -20L1149 -18M1149 -18L1137 -18L1115 -23L1093 -14L1072 -10L1068 -8L1057 9L1049 16L1044 15L1042 13L1032 -3M881 29L865 28L850 33L843 41L835 57L822 73L814 75L797 74L777 81L754 82L734 76L717 75L712 72L701 61L682 49"/>
+          <path stroke-width="22" d="M509 559L504 561L495 566L480 581M266 349L263 330L258 321L253 317L246 313L238 312L234 313L227 318L204 348L192 355L180 359L171 360L156 358L136 353M322 343L306 348L289 355M423 384L411 381L388 373L383 370L365 352L350 348L322 343M429 612L397 600L382 596L366 595L360 592L347 585L342 580L336 572L330 549L325 540L317 533L309 532L300 533L281 538L274 537L237 523L213 525L192 531L180 533L157 531L143 526L120 512L101 505L91 504L60 507L47 506L33 502L9 490L0 483L-8 474M480 581L475 584L471 591M289 355L284 357L277 357L271 355L266 349M322 343L310 344L298 348L289 355M-8 474L-14 461L-19 455M471 591L463 599L451 607L437 612L429 612M-19 455L-22 450L-27 431L-30 426L-47 373M-8 474L-16 462L-19 455M136 353L115 353L75 366L66 367L31 360L24 360L9 361L-14 371L-23 373L-47 373M-47 373L-69 369L-91 364L-112 355L-131 343"/>
+          <path stroke-width="18" d="M860 562L837 579L806 607L784 617L769 620L757 619L729 614L707 614L693 619L670 632L657 642L645 654L633 676L624 708L618 720L603 742L584 761L563 779L542 794M462 477L453 487L448 486L442 477L438 475L433 477L425 484L418 485L407 490L402 491L392 490L383 484L364 474L357 473L351 476L350 478L352 489L352 494L348 499M1172 97L1132 117L1118 133L1101 145L1094 152L1087 170L1084 176L1078 180L1069 182L1064 182L1055 178L1045 166L1040 163L1031 160L1024 160L1015 163L1005 172L999 180L992 192L988 197L980 204L975 205L967 205L949 196L939 194L934 195L928 199L924 203L918 213L912 232L905 242L898 248L841 261L826 260L804 254L794 252L771 254L760 260L733 292L725 298L688 311L673 315L658 317L645 326L616 349L603 355L594 362L585 366L562 365L553 367L523 376L512 383L500 385L489 385L455 381L447 382L433 386L423 384M482 471L476 474L471 474M348 499L348 499M347 500L343 508L332 520M348 499L348 499M348 499L347 500M331 522L328 527M331 521L331 522M1228 575L1212 567L1181 549L1165 546L1156 546L1144 548L1123 558L1108 567L1092 570L1079 568L1048 562L1031 561M328 527L328 528M326 531L326 533M328 528L326 531M326 533L322 537M465 475L462 477M332 520L331 521M1176 96L1172 97M860 562L849 566L826 569L811 569L787 566L750 565L728 567L707 570L690 576L669 576L660 574L638 561L625 558L622 556L617 556L613 558L569 555M1031 561L1008 560L953 548M569 555L563 552L557 555M625 558L623 560L617 560L613 558M926 542L937 547L953 548M557 555L526 561L509 559M569 555L557 555M926 542L912 541L899 544L887 548L860 562M953 548L937 540L934 540L926 542M613 558L625 558M953 548L935 543L926 542"/>
+          <path stroke-width="15" d="M479 465L473 455L465 447L451 435L433 398L423 384M429 612L431 628L439 661L437 705L438 714L444 737L446 755L444 773L438 797M486 478L479 465M509 559L505 539L507 531L511 520L509 512L486 478M486 478L484 468L479 465"/>
+          <path stroke-width="9" d="M1228 677L1215 672L1210 668L1197 654L1185 646L1173 647L1168 650L1162 656L1158 663L1154 666L1143 668L1134 665L1121 649L1115 645L1104 630M1097 616L1085 610L1073 606L1054 595L1047 587L1043 580L1043 572L1041 569L1033 564L1031 561M538 111L525 122L518 132L511 138L508 152L504 155L484 162L473 171L450 177L446 179L444 183L446 185L460 202L469 217L468 221L460 225L458 228L450 263L447 265L436 265L431 267L428 270L417 292L413 293L401 290L394 291L377 303L368 306L365 310M131 519L119 534L113 538L106 539L79 534L75 535L48 555L32 570L29 570L15 566L7 565L-18 571L-29 581L-43 583L-66 591L-73 597L-80 606L-84 609L-123 601L-133 605L-138 611M1104 630L1103 628M1103 628L1097 616M1111 629L1110 626M603 79L601 79L593 84L587 85M587 85L578 85L574 86M365 310L361 320M361 320L342 335L329 339L322 343M574 86L555 109L538 111M590 85L587 85M587 85L584 85M1110 626L1109 625M1109 625L1103 619L1097 616M1116 635L1111 629M1121 649L1116 635M619 89L621 91M604 79L603 79"/>
+          <path stroke-width="6" d="M1146 62L1134 55L1129 54L1124 56L1115 52L1109 53L1102 48L1091 36L1086 28M823 47L818 42L813 42L801 50L792 52L777 59L764 60L751 58L737 66L729 66M1086 28L1085 25L1088 22L1088 19L1083 14L1076 12L1072 6L1072 -0L1069 -5L1058 -12L1054 -22L1048 -33L1036 -40L1034 -40L1028 -35L1019 -32L1013 -33L1003 -42L998 -43L992 -42L985 -35L978 -31L971 -32L962 -35L958 -35L948 -26L947 -24L947 -17L945 -15M945 -15L940 -13L925 1L920 12L913 21L911 29L907 34L903 36L896 37M896 37L889 37L875 34L861 40L848 42L846 44L838 54L834 58L831 58L829 57L823 47M729 66L718 66L709 69L705 74L700 84L692 94L676 95L663 99L649 99L626 95L623 93L616 87L604 79"/>
         </g>
-        <g class="water-naam"><text x="735" y="492" transform="rotate(-22 735 492)">Lek</text><text x="436" y="262" transform="rotate(-72 436 262)">Hollandse IJssel</text><text x="60" y="546">Nieuwe Maas</text></g>
+        <g class="water-naam"><text x="735" y="330" transform="rotate(-24 735 330)">Lek</text><text x="446" y="212" transform="rotate(-60 446 212)">Hollandse IJssel</text><text x="62" y="384">Nieuwe Maas</text><text x="745" y="602">Merwede</text></g>
         <g class="plaats">
-          <g class="groot" transform="translate(320 437)"><circle r="7"/><text x="-14" y="8" text-anchor="end">Krimpen a/d IJssel</text></g>
-          <g transform="translate(319 367)"><circle r="7"/><text x="8" y="-16" text-anchor="end">Capelle a/d IJssel</text></g>
-          <g class="groot" transform="translate(439 354)"><circle r="7"/><text x="16" y="8">Ouderkerk a/d IJssel</text></g>
-          <g class="groot" transform="translate(559 503)"><circle r="7"/><text x="14" y="6">Lekkerkerk</text></g>
-          <g class="groot" transform="translate(539 147)"><circle r="7"/><text x="16" y="8">Gouderak</text></g>
-          <g transform="translate(622 310)"><circle r="7"/><text x="16" y="8">Berkenwoude</text></g>
-          <g class="groot" transform="translate(790 197)"><circle r="7"/><text x="16" y="8">Stolwijk</text></g>
-          <g transform="translate(788 83)"><circle r="7"/><text x="16" y="30">Haastrecht</text></g>
-          <g class="groot" transform="translate(628 39)"><circle r="7"/><text x="-14" y="-2" text-anchor="end">Gouda</text></g>
-          <g transform="translate(810 360)"><circle r="7"/><text x="14" y="-4">Bergambacht</text></g>
-          <g class="groot" transform="translate(984 300)"><circle r="7"/><text x="10" y="-18" text-anchor="end">Schoonhoven</text></g>
-          <g class="groot" transform="translate(349 612)"><circle r="7"/><text x="-14" y="8" text-anchor="end">Ridderkerk</text></g>
-          <g class="groot" transform="translate(524 640)"><circle r="7"/><text x="14" y="8">Alblasserdam</text></g>
-          <g transform="translate(575 556)"><circle r="7"/><text x="12" y="14">Nieuw-Lekkerland</text></g>
-          <g class="groot" transform="translate(30 404)"><circle r="7"/><text x="-14" y="-18">Rotterdam</text></g>
-          <g class="thuis" transform="translate(443 503)"><path class="vlaggetje" d="M-36-88H268V-44H12L0-26-12-44H-36Z"/><text x="-20" y="-57">Krimpen aan de Lek</text><circle r="26"/><path d="M8.500-21-7 3.500h9L-9 21 13-3H3Z"/></g>
+          <g class="groot" transform="translate(203 296)"><circle r="7"/><text x="-14" y="8" text-anchor="end">Rotterdam</text></g>
+          <g transform="translate(377 278)"><circle r="7"/><text x="14" y="-16" text-anchor="end">Capelle a/d IJssel</text></g>
+          <g transform="translate(378 321)"><circle r="7"/><text x="-14" y="10" text-anchor="end">Krimpen a/d IJssel</text></g>
+          <g transform="translate(452 270)"><circle r="7"/><text x="13" y="-8">Ouderkerk a/d IJssel</text></g>
+          <g class="groot" transform="translate(527 366)"><circle r="7"/><text x="14" y="10">Lekkerkerk</text></g>
+          <g transform="translate(672 172)"><circle r="7"/><text x="14" y="8">Stolwijk</text></g>
+          <g class="groot" transform="translate(570 73)"><circle r="7"/><text x="0" y="-18" text-anchor="middle">Gouda</text></g>
+          <g transform="translate(793 239)"><circle r="7"/><text x="14" y="2">Schoonhoven</text></g>
+          <g class="groot" transform="translate(396 431)"><circle r="7"/><text x="-14" y="8" text-anchor="end">Ridderkerk</text></g>
+          <g class="groot" transform="translate(499 446)"><circle r="7"/><text x="15" y="8">Alblasserdam</text></g>
+          <g class="groot" transform="translate(505 577)"><circle r="7"/><text x="-14" y="20" text-anchor="end">Dordrecht</text></g>
+          <g transform="translate(671 550)"><circle r="7"/><text x="8" y="-18">Sliedrecht</text></g>
+          <g transform="translate(986 538)"><circle r="7"/><text x="-12" y="-18" text-anchor="end">Gorinchem</text></g>
+          <g class="groot" transform="translate(14 73)"><circle r="7"/><text x="14" y="8">Delft</text></g>
+          <g class="thuis" transform="translate(455 370)"><path class="vlaggetje" d="M-30-76H268V-34H12L0-22-12-34H-30Z"/><text x="-16" y="-45">Krimpen aan de Lek</text><circle r="22"/><path d="M7-17.500-6 3h7.500L-7.500 17.500 11-2.500H2.500Z"/></g>
         </g>
       </svg>
       <figcaption>Kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption>
@@ -541,7 +518,6 @@
       <details name="vraag"><summary>Moet mijn oude groepenkast vervangen worden?</summary><p>Niet per se. Er is geen wettelijke plicht, en NEN 1010 geldt niet met terugwerkende kracht. Vervangen is wel verstandig als je kast nog stoppen heeft, geen aardlekschakelaar heeft of geen plek meer biedt voor een extra groep.</p></details>
       <details name="vraag"><summary>Wat kost een nieuwe groepenkast?</summary><p>Dat hangt af van het aantal groepen, of je 1 of 3 fasen hebt en wat er in de meterkast moet worden aangepast. Stuur een foto van je meterkast, dan krijg je een offerte voor jouw situatie.</p></details>
       <details name="vraag"><summary>Heb ik 3-fase nodig voor inductie of een laadpaal?</summary><p>Meestal niet. Los van elkaar passen ze doorgaans prima op 1 fase. Wil je alles tegelijk gebruiken, dan zorgt load balancing dat de auto even langzamer laadt. Doe de <a href="#aansluiting">aansluitcheck</a> voor een eerste indicatie.</p></details>
-      <details name="vraag"><summary>Wat verandert er in 2027 voor mijn zonnepanelen?</summary><p>Op 1 januari 2027 stopt het salderen. Voor stroom die je teruglevert krijg je dan nog een vergoeding: tot 2030 minimaal de helft van het kale leveringstarief. Je energieleverancier kan daar terugleverkosten van aftrekken. Zelf gebruiken is dus gunstiger, bijvoorbeeld door overdag te wassen of de auto te laden.</p></details>
       <details name="vraag"><summary>Mag ik zelf iets aan mijn groepenkast doen?</summary><p>Groepen aan- en uitzetten en de testknop van de aardlekschakelaar indrukken: ja. Open maken: nee. Ook met de hoofdschakelaar uit staat er nog spanning op de draden die de kast binnenkomen.</p></details>
     </div>
   </div>
@@ -554,9 +530,10 @@
       <h2>Vertel wat er speelt</h2>
       <p>Bij een storing kun je het beste bellen. Voor een klus is een bericht met een foto het handigst.</p>
       <dl>
-        <div><dt>Telefoon</dt><dd><a href="tel:+31600000000">06 00 00 00 00</a></dd></div>
-        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/31600000000">Stuur een bericht</a></dd></div>
-        <div><dt>E-mail</dt><dd><a href="mailto:info@example.com">info@example.com</a></dd></div>
+        <div><dt>Telefoon</dt><dd><a href="tel:+31639087075">06 39 08 70 75</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/31639087075">Stuur een bericht</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:nayirelektrotechniek@gmail.com">nayirelektrotechniek@gmail.com</a></dd></div>
+        <div><dt>Adres</dt><dd>Kamillestraat 1, 2931 TE Krimpen aan de Lek</dd></div>
       </dl>
     </div>
     <form id="contactformulier">
@@ -564,7 +541,7 @@
       <label>Woonplaats <input name="plaats" autocomplete="address-level2" required></label>
       <label>Waar gaat het over?
         <select name="onderwerp">
-          <option>Licht en stopcontacten</option><option>Keuken en inductie</option><option>Groepenkast</option><option>Laadpaal</option><option>Zon en batterij</option><option>Verbouwing</option><option>Storing</option><option>Iets anders</option>
+          <option>Licht en stopcontacten</option><option>Keuken en inductie</option><option>Groepenkast</option><option>Laadpaal</option><option>Verbouwing</option><option>Storing</option><option>Iets anders</option>
         </select>
       </label>
       <label>Je bericht <textarea name="bericht" rows="5" required></textarea></label>
@@ -581,14 +558,14 @@
 <footer class="voet">
   <div class="binnen">
     <svg class="voet-logo" viewBox="140 185 974 834" role="img" aria-label="Nayir Elektrotechniek"><use href="#merk"/><use href="#woord"/></svg>
-    <address>Nayir Elektrotechniek<br>Krimpen aan de Lek<br><a href="tel:+31600000000">06 00 00 00 00</a><br><a href="mailto:info@example.com">info@example.com</a></address>
-    <p>KvK 00000000<br>Btw-id NL000000000B00<br><a href="privacy.html">Privacyverklaring</a></p>
+    <address>Nayir Elektrotechniek<br>Kamillestraat 1<br>2931 TE Krimpen aan de Lek<br><a href="tel:+31639087075">06 39 08 70 75</a><br><a href="mailto:nayirelektrotechniek@gmail.com">nayirelektrotechniek@gmail.com</a></address>
+    <p>KvK 42226807<br>Btw-id NL005600087B05<br><a href="privacy.html">Privacyverklaring</a></p>
   </div>
 </footer>
 
 <div class="duimbalk">
-  <a href="tel:+31600000000">Bellen</a>
-  <a href="https://wa.me/31600000000?text=Hallo%20Nayir%20Elektrotechniek%2C%20ik%20heb%20een%20vraag%20over%20">WhatsApp</a>
+  <a href="tel:+31639087075">Bellen</a>
+  <a href="https://wa.me/31639087075?text=Hallo%20Nayir%20Elektrotechniek%2C%20ik%20heb%20een%20vraag%20over%20">WhatsApp</a>
 </div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>

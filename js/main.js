@@ -23,8 +23,7 @@ const UITLEG = {
   2: ['Keuken en inductie', 'Kookplaat, oven en vaatwasser elk op de juiste groep.'],
   3: ['Groepenkast', 'Vervangen, uitbreiden of een groep erbij.'],
   4: ['Laadpaal', 'Thuis laden, afgestemd op wat je aansluiting aankan.'],
-  5: ['Zon en batterij', 'Zonnepanelen aansluiten en meer van je eigen stroom gebruiken.'],
-  6: ['Verbouwing', 'Van leidingen in de ruwbouw tot de laatste afdekplaat.'],
+  5: ['Verbouwing', 'Van leidingen in de ruwbouw tot de laatste afdekplaat.'],
 };
 
 function leguit(kop, tekst, link, href) {
@@ -36,10 +35,10 @@ function leguit(kop, tekst, link, href) {
 }
 
 function storing() {
-  zet(7, true);
+  zet(6, true);
   hero.classList.add('fout');
-  setTimeout(() => { zet(7, false); hero.classList.remove('fout'); }, rustig ? 250 : 750);
-  leguit('Groep 7 klapt eruit', 'Gebeurt dit bij jou ook steeds? Dan zit er een fout in die groep. Laat hem uit staan en loop het stappenplan na.', 'Naar het stappenplan', '#storing');
+  setTimeout(() => { zet(6, false); hero.classList.remove('fout'); }, rustig ? 250 : 750);
+  leguit('Groep 6 klapt eruit', 'Gebeurt dit bij jou ook steeds? Dan zit er een fout in die groep. Laat hem uit staan en loop het stappenplan na.', 'Naar het stappenplan', '#storing');
 }
 
 $('.rail').addEventListener('click', e => {
@@ -57,14 +56,14 @@ $('.rail').addEventListener('click', e => {
   if (!staatAan(0)) {
     return leguit('De hoofdschakelaar staat uit', 'Zet die eerst om, dan doen de groepen het weer.', 'Bekijk alle groepen', '#diensten');
   }
-  if (n === 7) return storing();
+  if (n === 6) return storing();
   zet(n, !staatAan(n));
   leguit(UITLEG[n][0], UITLEG[n][1], `Lees meer bij groep ${n}`, `#groep-${n}`);
 });
 
 // Eén keer bij het laden: het huis komt groep voor groep onder stroom.
 let opstart;
-const volgorde = rustig ? [] : [3, 1, 2, 6, 5, 4];
+const volgorde = rustig ? [] : [3, 1, 2, 5, 4];
 if (!rustig) {
   volgorde.forEach(n => zet(n, false));
   const volgende = () => {

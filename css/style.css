@@ -74,7 +74,6 @@ a[href^="tel:"] { white-space: nowrap; }
 .voeding { fill: none; stroke: #3A3D3E; stroke-width: 7; }
 .muur { fill: none; stroke: var(--wit); stroke-width: 7; stroke-linejoin: miter; }
 .muur.dak { stroke-width: 11; stroke-linejoin: round; stroke-linecap: round; }
-.muur.dun { stroke-width: 4; }
 .kamer { fill: #0B0C0C; }
 .meubel { fill: var(--uit); }
 .detail { fill: #1A1C1C; }
@@ -82,14 +81,13 @@ a[href^="tel:"] { white-space: nowrap; }
 .lijn { stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 .gloed, .vonk { opacity: 0; }
 .vonk { fill: #fff; stroke: #000; stroke-width: 3; }
-.panelen .kamer { fill: var(--uit); }
 .koets, .paal { fill: var(--uit); }
 .ruit, .band { fill: #000; }
 .band { stroke: #4A4E4F; stroke-width: 4; }
 .velg { fill: #4A4E4F; }
 .kabel { fill: none; stroke: var(--uit); stroke-width: 5; stroke-linecap: round; }
 .led { fill: #000; }
-.huis :is(.kamer, .meubel, .detail, .koets, .paal, .cel) { transition: fill .12s; }
+.huis :is(.kamer, .meubel, .detail, .koets, .paal) { transition: fill .12s; }
 
 .stroom .voeding { stroke: var(--amber); }
 .stroom .aan .kamer { fill: var(--amber); }
@@ -97,19 +95,18 @@ a[href^="tel:"] { white-space: nowrap; }
 .stroom .aan .detail { fill: #fff; }
 .stroom .aan :is(.draad, .lijn) { stroke: #000; }
 .stroom .aan .gloed { opacity: 1; fill: #FFDD7A; }
-.stroom .aan .cel { fill: var(--amber); }
 .stroom .aan .koets { fill: var(--amber); }
 .stroom .aan .paal, .stroom .aan .velg { fill: var(--wit); }
 .stroom .aan .band { stroke: var(--wit); }
 .stroom .aan .kabel { stroke: var(--wit); }
 .stroom .aan .led { fill: var(--amber); }
 .fout .vonk { opacity: 1; }
-.fout .huis [data-groep="7"] { animation: flikker .75s steps(1) both; }
+.fout .huis [data-groep="6"] { animation: flikker .75s steps(1) both; }
 @keyframes flikker { 0%, 45% { opacity: 1; } 25%, 70% { opacity: .15; } 60% { opacity: 1; } }
 
 /* ── De kast ── */
 .kast { position: relative; z-index: 3; display: grid; grid-template-columns: minmax(0, 1fr) minmax(270px, 340px); gap: 0 clamp(20px, 2.6vw, 44px); padding: 20px var(--zij) 24px; background: var(--kast); color: #000; }
-.rail { position: relative; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; padding-inline: 10px; }
+.rail { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; padding-inline: 10px; }
 .rail::before { content: ""; position: absolute; inset: 62px 0 auto; height: 34px; background: linear-gradient(#9DA3A0 0 4px, #CDD2CF 4px 30px, #9DA3A0 30px); }
 .automaat { position: relative; display: grid; grid-template-rows: auto auto auto 1fr; justify-items: center; gap: 7px; min-height: 168px; padding: 10px 6px 12px; border: 0; border-radius: 4px; background: #fff; box-shadow: inset 0 0 0 1px var(--kast-rand), inset 0 -4px 0 #D5DAD7; color: #000; font: 500 .9375rem/1.2 var(--lees); cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .automaat:hover { background: #FFF6DB; }
@@ -336,6 +333,7 @@ figcaption { margin-top: 12px; font-size: .9375rem; color: var(--tekst-zacht); }
   .automaat { min-height: 146px; padding: 8px 3px 9px; gap: 6px; font-size: .8125rem; }
   .hendel { height: 48px; width: 36px; }
   .hendel::before { height: 22px; transform: translateY(18px); }
+  .hoofd { grid-column: span 2; }
   .hoofd .hendel { width: 50px; }
   .uitleg { padding-inline: 8px; min-height: 128px; align-content: start; }
 
@@ -367,7 +365,7 @@ figcaption { margin-top: 12px; font-size: .9375rem; color: var(--tekst-zacht); }
   .strip { max-width: 260px; }
   .plaats g:not(.groot, .thuis), .water-naam { display: none; }
   .landkaart { aspect-ratio: 1; }
-  .plaats .groot text { font-size: 27px; }
+  .plaats .groot text { font-size: 30px; }
   .vragen details p { padding-right: 0; }
   .contact form { grid-template-columns: 1fr; }
   .contact form .knop { flex: 1 1 100%; }
